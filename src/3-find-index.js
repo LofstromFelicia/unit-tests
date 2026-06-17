@@ -1,3 +1,3 @@
-export const findIndex = (array, value) => {
-  return
+export const findIndex = (array, item) => {
+  return array.indexOf(item)
 }
